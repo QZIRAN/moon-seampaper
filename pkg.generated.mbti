@@ -1,0 +1,23 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "QZIRAN/seampaper"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn choose_cut(Int32, Int32, Array[(Int32, Int32)]) -> Decision
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) enum Decision {
+  Cut(Int32)
+  Blocked
+  InvalidInput
+}
+
+// Type aliases
+
+// Traits

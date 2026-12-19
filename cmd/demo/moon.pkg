@@ -1,0 +1,5 @@
+import {
+  "QZIRAN/seampaper",
+}
+
+pkgtype(kind: "executable")
